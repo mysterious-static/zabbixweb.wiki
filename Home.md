@@ -21,6 +21,7 @@ Installation is super easy:
   * `vm.memory.size[free]`  (Decimal)
   * `vm.memory.size[cached]`  (Decimal)
   * `vm.memory.size[inactive]`  (Decimal)
+
 •Open a web browser page to http://yourzabbixserver/zabbixweb-0.1-release/index.html
 
 •Enjoy!
