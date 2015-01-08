@@ -2,7 +2,10 @@ Welcome to the zabbixweb wiki!
 
 This is a GUI dashboard for Zabbix hosts.  It will list the hostname, OS, Load ÷ CPU cores, number of processes, memory usage, ping, traffic on the default interface, and disk usage.
 
+***
+
 Installation is super easy: 
+
 •Download and extract the files on your Zabbix server, somewhere web-accessible.
 
 •Edit index.html and change line 115:
